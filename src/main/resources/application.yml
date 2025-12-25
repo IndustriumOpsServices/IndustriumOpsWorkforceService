@@ -1,0 +1,11 @@
+eureka:
+  client:
+    # Set to true if you want the service to register itself with the Eureka server
+    register-with-eureka: true
+    # The URL of the Eureka server instance(s)
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+    fetch-registry: true
+  instance:
+    # This property helps the Eureka UI display the service with a human-readable hostname/IP
+    hostname: localhost
